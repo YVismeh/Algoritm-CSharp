@@ -1,0 +1,14 @@
+/home/yvismeh/Documents/cSharp/DPPoolKhord/bin/Debug/net10.0/DPPoolKhord
+/home/yvismeh/Documents/cSharp/DPPoolKhord/bin/Debug/net10.0/DPPoolKhord.deps.json
+/home/yvismeh/Documents/cSharp/DPPoolKhord/bin/Debug/net10.0/DPPoolKhord.runtimeconfig.json
+/home/yvismeh/Documents/cSharp/DPPoolKhord/bin/Debug/net10.0/DPPoolKhord.dll
+/home/yvismeh/Documents/cSharp/DPPoolKhord/bin/Debug/net10.0/DPPoolKhord.pdb
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.GeneratedMSBuildEditorConfig.editorconfig
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.AssemblyInfoInputs.cache
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.AssemblyInfo.cs
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.csproj.CoreCompileInputs.cache
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.dll
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/refint/DPPoolKhord.dll
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.pdb
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/DPPoolKhord.genruntimeconfig.cache
+/home/yvismeh/Documents/cSharp/DPPoolKhord/obj/Debug/net10.0/ref/DPPoolKhord.dll

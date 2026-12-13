@@ -1,0 +1,14 @@
+/home/yvismeh/Documents/cSharp/DPKoleposhti/bin/Debug/net10.0/DPKoleposhti
+/home/yvismeh/Documents/cSharp/DPKoleposhti/bin/Debug/net10.0/DPKoleposhti.deps.json
+/home/yvismeh/Documents/cSharp/DPKoleposhti/bin/Debug/net10.0/DPKoleposhti.runtimeconfig.json
+/home/yvismeh/Documents/cSharp/DPKoleposhti/bin/Debug/net10.0/DPKoleposhti.dll
+/home/yvismeh/Documents/cSharp/DPKoleposhti/bin/Debug/net10.0/DPKoleposhti.pdb
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.GeneratedMSBuildEditorConfig.editorconfig
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.AssemblyInfoInputs.cache
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.AssemblyInfo.cs
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.csproj.CoreCompileInputs.cache
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.dll
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/refint/DPKoleposhti.dll
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.pdb
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/DPKoleposhti.genruntimeconfig.cache
+/home/yvismeh/Documents/cSharp/DPKoleposhti/obj/Debug/net10.0/ref/DPKoleposhti.dll

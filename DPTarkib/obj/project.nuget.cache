@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7uO5/Z6ojs8=",
+  "success": true,
+  "projectFilePath": "/home/yvismeh/Documents/cSharp/DPTarkib/DPTarkib.csproj",
+  "expectedPackageFiles": [
+    "/home/yvismeh/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.13/microsoft.aspnetcore.app.ref.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
